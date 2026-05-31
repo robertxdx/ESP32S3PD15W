@@ -1,0 +1,15 @@
+# KiCad local state
+*.kicad_prl
+*.lck
+*.kicad_sch-bak
+*-backups/
+.history/
+fp-info-cache
+
+# Render scratch and regenerated exports
+Render/
+
+# OS/editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
